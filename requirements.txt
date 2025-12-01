@@ -1,0 +1,22 @@
+pandas
+fastapi
+pydantic
+uvicorn
+dotenv
+seaborn
+matplotlib
+scipy
+SQLAlchemy
+pymysql
+bcrypt
+scikit-learn
+alembic
+jwt
+imbalanced-learn
+xgboost
+lightgbm
+jinja2
+numpy
+# shap
+
+

@@ -17,6 +17,7 @@ xgboost
 lightgbm
 jinja2
 numpy
+pyngrok
 # shap
 
 

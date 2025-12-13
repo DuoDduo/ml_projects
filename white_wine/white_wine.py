@@ -3,6 +3,7 @@
 from sklearn.linear_model import LinearRegression
 from sklearn.preprocessing import StandardScaler
 from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 import joblib
 import numpy as np
@@ -14,6 +15,15 @@ scaler = joblib.load("white_wine_scaler.pkl")
 
 # initializing fastAPI
 app = FastAPI()
+
+# Add CORS middleware
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5173"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 # creating the pydantc model
 class WhiteWineFeatures(BaseModel):
